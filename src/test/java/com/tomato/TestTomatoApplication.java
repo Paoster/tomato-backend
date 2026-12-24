@@ -1,4 +1,4 @@
-package com.example.tomato;
+package com.tomato;
 
 import org.springframework.boot.SpringApplication;
 
